@@ -1,4 +1,4 @@
-These are the release notes for SymPy 1.1.2.Test
+These are the release notes for SymPy 1.1.2.
 
 SymPy 1.1.2 has not been released yet. 
 
