@@ -19,20 +19,17 @@ As a 1.1.2 release, there are some major changes, many of which are
 breaking. See also the "backwards compatibility breaks and deprecations"
 section below.
 
-* Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1. 
-* This is a major change (#6)
-* This is another major change... ([#6](../pull/6))
+* Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1.
 
 ## Backwards compatibility breaks and deprecations
-* Something has been deprecated! (#6)
 
 
 ## New features
-* New feature! Hooray! (#6)
+* 
 
 
 ## Minor changes
-* Tiny, tiny... change (#6)
+*
 
 
 ## Authors
