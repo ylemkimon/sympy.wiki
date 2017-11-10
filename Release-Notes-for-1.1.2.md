@@ -20,16 +20,21 @@ breaking. See also the "backwards compatibility breaks and deprecations"
 section below.
 
 * Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1.
+* This is a major change ([#7](../pull/7))
+* This is another major change... ([#7](../pull/7))
 
 ## Backwards compatibility breaks and deprecations
+* Something has been deprecated! ([#7](../pull/7))
 
 
 ## New features
-* 
+* New feature! Hooray! ([#7](../pull/7))
+
 
 
 ## Minor changes
-*
+* Tiny, tiny... change ([#7](../pull/7))
+
 
 
 ## Authors
