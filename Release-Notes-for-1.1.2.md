@@ -21,7 +21,7 @@ section below.
 
 * Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1. 
 * This is a major change (#6)
-* This is another major change... ([#6](../pulls/6))
+* This is another major change... ([#6](../pull/6))
 
 ## Backwards compatibility breaks and deprecations
 * Something has been deprecated! (#6)
