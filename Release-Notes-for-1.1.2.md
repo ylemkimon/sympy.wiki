@@ -22,16 +22,21 @@ section below.
 * Python 3.3 is no longer supported. If you require Python 3.3 support, use SymPy 1.1.1.
 * This is a major change ([#8](../pull/8))
 * This is another major change... ([#8](../pull/8))
+* This is a major change ([#8](../pull/8))
+* This is another major change... ([#8](../pull/8))
 
 ## Backwards compatibility breaks and deprecations
+* Something has been deprecated! ([#8](../pull/8))
 * Something has been deprecated! ([#8](../pull/8))
 
 
 ## New features
 * New feature! Hooray! ([#8](../pull/8))
+* New feature! Hooray! ([#8](../pull/8))
 
 
 ## Minor changes
+* Tiny, tiny... change ([#8](../pull/8))
 * Tiny, tiny... change ([#8](../pull/8))
 
 
